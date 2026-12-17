@@ -1,0 +1,41 @@
+.toast {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 10000;
+  padding: 14px 20px;
+  border-radius: 8px;
+  color: white;
+}
+
+.toast-success {
+  background: #15803d;
+}
+
+.toast-error {
+  background: #b91c1c;
+}
+
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.badge.buy {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.badge.sell {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.field-error {
+  margin: 4px 0;
+  color: red;
+  font-size: 14px;
+}

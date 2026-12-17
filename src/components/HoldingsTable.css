@@ -1,0 +1,47 @@
+.holdings-container {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.holdings-container h2 {
+  margin-bottom: 20px;
+}
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.holdings-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 850px;
+}
+
+.holdings-table th,
+.holdings-table td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.holdings-table th {
+  background: #f4f4f4;
+}
+
+.holdings-table tfoot {
+  font-weight: bold;
+  background: #f4f4f4;
+}
+
+.profit {
+  color: green;
+  font-weight: bold;
+}
+
+.loss {
+  color: red;
+  font-weight: bold;
+}
